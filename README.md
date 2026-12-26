@@ -123,6 +123,7 @@ This repository contains my solutions to LeetCode problems, focusing on improvin
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -173,6 +174,7 @@ This repository contains my solutions to LeetCode problems, focusing on improvin
 | [3718-smallest-missing-multiple-of-k](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -489,6 +491,7 @@ This repository contains my solutions to LeetCode problems, focusing on improvin
 | [3536-maximum-product-of-two-digits](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Math
 |  |
@@ -746,6 +749,7 @@ This repository contains my solutions to LeetCode problems, focusing on improvin
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
