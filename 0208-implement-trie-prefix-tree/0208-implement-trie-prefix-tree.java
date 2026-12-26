@@ -1,10 +1,12 @@
-class TrieNode {
 
-    TrieNode[] children = new TrieNode[26];
-    boolean eow = false;
-}
 
 class Trie {
+    class TrieNode {
+
+        TrieNode[] children = new TrieNode[26];
+        boolean eow = false;
+    }
+
     TrieNode root;
 
     public Trie() {
