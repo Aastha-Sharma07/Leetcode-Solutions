@@ -70,6 +70,7 @@ This repository contains my solutions to LeetCode problems, focusing on improvin
 | [0860-lemonade-change](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/0877-stone-game) |
+| [0896-monotonic-array](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/0896-monotonic-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/Aastha-Sharma07/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
